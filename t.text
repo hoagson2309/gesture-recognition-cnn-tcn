@@ -1,0 +1,32 @@
+python -m venv gesture_env
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+gesture_env\Scripts\Activate.ps1
+
+python webcam_test.py
+
+
+py -3.11 -m venv gesture_env
+gesture_env\Scripts\activate
+
+(gesture_env) PS C:\SAXION\concac3cm\Year 2\Quarter 3\Deep Learning\final project gesture\gesture_env\Scripts> python.exe -m pip install --upgrade pip
+
+pip install --upgrade pip
+pip install tensorflow
+pip install opencv-python
+
+
+Win + R
+regedit
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
+LongPathsEnabled => 1
+
+pip uninstall numpy -y
+pip cache purge
+
+pip install numpy==1.26.4
+
+pip uninstall opencv-python -y
+
+python -c "import numpy as np; print(np.__version__)"
+python -c "import cv2; print(cv2.__version__)"
+python -c "import tensorflow as tf; print(tf.__version__)"
